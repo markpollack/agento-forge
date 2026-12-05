@@ -57,7 +57,7 @@ Answer questions grounded in this corpus. Navigate using routing tables, not bru
 | Templates (12 docs) | `templates/` | Fill-in templates for every phase output |
 | Consumer-first design | `guides/consumer-first-design.md` + `examples/consumer-first-client/README.md` | Worked example, five operation questions, proportional design and pasteable session prompt |
 | Getting started | `guides/getting-started.md` | Step-by-step walkthrough of applying Forge |
-| Engineering standards | `guides/java-library-quality.md`, `guides/authoring-surface-quality.md`, `guides/second-implementation-protocol.md` | The Java quality bar; refuse-don't-default for surfaces people author against; the cold-second-implementation protocol |
+| Engineering standards | `guides/java-library-quality.md`, `guides/typescript-frontend-quality.md`, `guides/authoring-surface-quality.md`, `guides/second-implementation-protocol.md` | The Java quality bar; refuse-don't-default for surfaces people author against; the cold-second-implementation protocol |
 | Methodology comparisons & research | `inbox/` | BMAD-METHOD comparison, AGENTS.md standard, PLANS.md convergence (staging area) |
 
 ## Corpus Layout

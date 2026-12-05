@@ -50,6 +50,7 @@ distilled into the template where the session meets it.
 | How do I specify architecture before a spike, document existing code afterwards, and explain the changes? | `provisional/architecture-documentation/README.md` then `SPEC-MODE.md` (before/review/after/changes), `ASSESS.md` and `PALETTE.md`; local tools in `tooling/` — provisional |
 | What should a stage gate's exit report actually say? | `phases/phase-review-template.md` (Gate Exit Is a Measured Report) |
 | What is our Java quality bar? (JaCoCo floors, ArchUnit, JSpecify/NullAway, Error Prone, OSV dependency scan, concurrency and Lincheck, PMD + CPD, SpotBugs, PIT, Javadoc) | `guides/java-library-quality.md` — **the canonical standard**, formerly GP-9 `java-library-finishing-touches.md` |
+| What is our TypeScript frontend quality bar? (pins, strict `tsc`, type-aware ESLint + complexity, Vitest coverage floor, Playwright, Maven-hosted frontends) | `guides/typescript-frontend-quality.md` — **the canonical TypeScript standard**; evidence in `~/projects/typescript-stack-kb/` |
 | How do I make `@NullMarked` actually mean something? | `guides/java-library-quality.md` §4.7 (JSpecify ships annotations only — NullAway at ERROR is the enforcer; wiring, config decisions, adoption triage) |
 | `Optional<T>` or `@Nullable` for this return? | `guides/java-library-quality.md` §4.7 (the criterion is *can the caller act on the absence?*, not method-vs-field) |
 | How does Forge compare to other AI methodologies? | `inbox/bmad-vs-forge-comparison.md`, `inbox/another-ai-methodology.md` |
@@ -67,7 +68,7 @@ distilled into the template where the session meets it.
 | Phase definitions | `phases/` | Phase 0-5 detailed descriptions, exit criteria, anti-patterns |
 | Templates | `templates/` | Fill-in templates for vision, research, design, roadmap, learnings, reviews |
 | Project variants | `variants/` | Agent, project, research, steward, kb — when to use each, key differences |
-| Guides | `guides/` | Getting started, **the canonical Java quality standard** (`java-library-quality.md` — the single home; the `grand-plan/v2` and research-KB `conversations/archive/` copies are frozen snapshots), authoring-surface quality, the second-implementation protocol, project instruction files (`AGENTS.md` / `CLAUDE.md`), research project structure |
+| Guides | `guides/` | Getting started, **the canonical TypeScript frontend standard** (`typescript-frontend-quality.md`), **the canonical Java quality standard** (`java-library-quality.md` — the single home; the `grand-plan/v2` and research-KB `conversations/archive/` copies are frozen snapshots), authoring-surface quality, the second-implementation protocol, project instruction files (`AGENTS.md` / `CLAUDE.md`), research project structure |
 | Examples | `examples/` | Minimal directory structure examples for each variant |
 | Provisional experiments | `provisional/` | Dogfooded methods under evaluation; not normative until their promotion gate passes |
 | Unsorted | `inbox/` | Methodology comparisons, AGENTS.md/PLANS.md convergence research (staging area) |
@@ -85,7 +86,7 @@ distilled into the template where the session meets it.
 
 This corpus does **not** contain:
 - Working code implementations (only methodology docs and templates)
-- Language-specific tooling beyond Java (only `guides/java-library-quality.md` exists)
+- Language-specific tooling beyond Java and TypeScript frontends (`guides/java-library-quality.md`, `guides/typescript-frontend-quality.md`)
 - Claude Code configuration or prompt engineering guidance
 - Forge skill source code (the `/forge-project`, `/forge-research` etc. skills live elsewhere)
 - Case studies or production usage reports

@@ -76,6 +76,7 @@ These carry rules too, but they are instruments and standards rather than concep
 | To run a cold second implementation against your own contract without it cheating | [`../guides/second-implementation-protocol.md`](../guides/second-implementation-protocol.md) |
 | To design a surface people author against (DSL, fluent API, CLI) so mistakes get real diagnostics | [`../guides/authoring-surface-quality.md`](../guides/authoring-surface-quality.md) |
 | The Java quality bar (JaCoCo, ArchUnit, JSpecify/NullAway, OWASP, Javadoc) | [`../guides/java-library-quality.md`](../guides/java-library-quality.md) |
+| The TypeScript frontend quality bar (strict `tsc`, type-aware ESLint, complexity ratchet, Vitest coverage floor, Playwright) | [`../guides/typescript-frontend-quality.md`](../guides/typescript-frontend-quality.md) |
 | To batch-ingest research results into an existing KB, or scout references for a new one | [`../guides/curator-intake.md`](../guides/curator-intake.md) · [`../guides/reference-harvest.md`](../guides/reference-harvest.md) |
 | To dogfood architecture documentation before a spike or from existing code, with reader-selected views and evidence labels | [`../provisional/architecture-documentation/README.md`](../provisional/architecture-documentation/README.md) — provisional, not doctrine; phase docs distill the opt-in procedure |
 | Which variant to use, and how Phase 4 differs across them | [`../variants/README.md`](../variants/README.md) |
