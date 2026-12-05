@@ -2,7 +2,9 @@
 
 This is the standard for every TypeScript frontend we build: Vite apps, React UIs, Phaser games, and clients served by
 a Spring, Quarkus or Micronaut backend. Use it as the checklist when starting or hardening a frontend. It is the
-TypeScript counterpart of [`java-library-quality.md`](java-library-quality.md).
+TypeScript counterpart of [`java-library-quality.md`](java-library-quality.md). How the code itself should be
+written (types, boundaries, React, Phaser and test code) is its sibling,
+[`typescript-coding-practices.md`](typescript-coding-practices.md).
 
 > **This is the canonical TypeScript engineering standard; edit it here.** Written 2026-12-05 from first-hand runs:
 > the ACP claims desk (`acp-claims-desk` `8056c88`..`b21f768`, where every gate here was falsified), Bored Ball v2,
